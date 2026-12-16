@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/0877-stone-game) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2256-minimum-average-difference](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/2295-replace-elements-in-an-array) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0788-rotated-digits](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/0788-rotated-digits) |
 | [0799-champagne-tower](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/0799-champagne-tower) |
 | [0877-stone-game](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/0877-stone-game) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Minimax
 |  |
 | ------- |
@@ -365,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Number Theory
 |  |
