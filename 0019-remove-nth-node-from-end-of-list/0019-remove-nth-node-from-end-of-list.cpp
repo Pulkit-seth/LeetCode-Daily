@@ -19,7 +19,8 @@ public:
         len ++;
         temp = temp->next;
         }
-        if(len == n) return head->next;
+        if(len == n) {
+            return head->next; }
         ListNode* t1 = head;
         for(int i =1; i< len - n; i++){
            t1 = t1->next;
