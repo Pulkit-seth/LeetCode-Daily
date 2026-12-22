@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
 | ------- |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/2409-count-days-spent-together) |
 | [3498-reverse-degree-of-a-string](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String Matching
 |  |
 | ------- |
@@ -245,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/0215-kth-largest-element-in-an-array) |
 | [0349-intersection-of-two-arrays](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/0349-intersection-of-two-arrays) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
@@ -326,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/0011-container-with-most-water) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Enumeration
 |  |
@@ -336,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/0383-ransom-note) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Indexed Tree
 |  |
 | ------- |
