@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/0160-intersection-of-two-linked-lists) |
 | [0349-intersection-of-two-arrays](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/0383-ransom-note) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/1796-second-largest-digit-in-a-string) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/2295-replace-elements-in-an-array) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/0383-ransom-note) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/1796-second-largest-digit-in-a-string) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Pulkit-seth/LeetCode-Daily/tree/master/2053-kth-distinct-string-in-an-array) |
